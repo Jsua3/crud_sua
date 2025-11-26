@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(tree:*)",
+      "Bash(dir /s \"C:\\Users\\Predator\\IdeaProjects\\crud\\src\")",
+      "Bash(findstr:*)",
+      "Bash(while read file)",
+      "Bash(do wc -l \"$file\")",
+      "Bash(awk:*)",
+      "Bash(done)",
+      "Bash(mvn clean compile:*)",
+      "Bash(while read f)",
+      "Bash(ls -la \"C:\\Users\\Predator\\IdeaProjects\\crud\\src\\main\\java\\com\\crud\\models\"\" && echo \"---\" && ls -la \"C:UsersPredatorIdeaProjectscrudsrcmainjavacomcrudservices\"\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
